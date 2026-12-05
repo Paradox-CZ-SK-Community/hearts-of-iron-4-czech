@@ -19,7 +19,7 @@
  AAT_nordic_cooperation.1.a: "Nemůžeme si dovolit další eskalaci konfliktu"
  AAT_nordic_cooperation.1.b: "Už jsou mrtví, jen o tom ještě nevědí"
  AAT_nordic_cooperation.2.t: "[FROM.GetName] nabízí pomoc v našem válečném úsilí"
- AAT_nordic_cooperation.2.desc: "V těchto zrádných časech se vazby, kterými sme my a [FROM.GetNonIdeologyName] spojeny, ukázaly jako neocenitelné. V čase, když na nás útočí [?NORDIC_attacker.GetName], nám projevili podporu, a nyní jsou ochotni zajít ještě dál a nabídli se, že se zapojí do obrany naší země. Koneckonců, útok na jednoho z nás je útokem na všechny severské národy."
+ AAT_nordic_cooperation.2.desc: "V těchto zrádných časech se vazby, kterými jsme my a [FROM.GetNonIdeologyName] spojeny, ukázaly jako neocenitelné. V čase, když na nás útočí [?NORDIC_attacker.GetName], nám projevili podporu, a nyní jsou ochotni zajít ještě dál a nabídli se, že se zapojí do obrany naší země. Koneckonců, útok na jednoho z nás je útokem na všechny severské národy."
  AAT_nordic_cooperation.2.a: "Jejich pomoc je vítaná"
  AAT_nordic_cooperation.2.b: "Zvládneme to i bez nich"
  AAT_nordic_cooperation.3.t: "[FROM.GetName] odmítá naši nabídku pomoci"

@@ -64,7 +64,7 @@
  UNIT_SELECT_ASSIGNED_HINT: "\n§GCtrl+Pravý klik§! pro výběr jednotek přiřazených k tomuto rozkazu"
  UNIT_DELETE_SINGLE_ORDER_HINT: "\n§GPravý klik§! pro odstranění pouze přední skupiny armády bez odstranění armádních front"
  ORDER_HOTKEY_TO_CANCEL: "\nPro zrušení při vykreslování zmáčkněte §GEscape§!."
- ORDER_HOTKEY_TO_CYCLE_CONNECTIONS: "\nZmáčkněte §GTab§! počas kreslení pro výběr dalšího připojení."
+ ORDER_HOTKEY_TO_CYCLE_CONNECTIONS: "\nZmáčkněte §GTab§! během kreslení pro výběr dalšího připojení."
  HIGH_PRIORITY: "§TVysoká priorita§!"
  MEDIUM_PRIORITY: "§TStřední priorita§!"
  LOW_PRIORITY: "§TNízká priorita§!"

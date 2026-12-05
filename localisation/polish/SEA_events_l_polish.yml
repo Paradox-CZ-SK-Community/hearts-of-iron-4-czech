@@ -1344,7 +1344,7 @@
  SEA_PRC_misc_events.2.desc: "Čínský lid pochybuje o našem odhodlání čelit zahraničním vetřelcům."
  SEA_PRC_misc_events.2.a: "Musíme změnit jejich názor"
  SEA_PRC_misc_events.3.t: "$PRC_pavel_mif$ obětí [SOV.GetAdjective] čistek"
- SEA_PRC_misc_events.3.desc: "$PRC_pavel_mif$, bývalý mentor 28 ½ bolševiků a významná postava Komunistické strany Číny i Sunjatsenovy univerzity v Moskvě, byl zatčen a popraven během čistek, ktoré provádí [SOV.GetNameDef]. Jeho vazby na někdejší Stalinovy protivníky se mu staly osudnými."
+ SEA_PRC_misc_events.3.desc: "$PRC_pavel_mif$, bývalý mentor 28 ½ bolševiků a významná postava Komunistické strany Číny i Sunjatsenovy univerzity v Moskvě, byl zatčen a popraven během čistek, které provádí [SOV.GetNameDef]. Jeho vazby na někdejší Stalinovy protivníky se mu staly osudnými."
  SEA_PRC_misc_events.3.a: "Velká ztráta"
  SEA_PRC_misc_events.5.t: "$PRC_he_long$ a Druhá frontová armáda dorazili do [ROOT.capital.GetName]"
  SEA_PRC_misc_events.5.desc: "Po více než třech letech uniku před nacionalistickými silami dorazil $PRC_he_long$ do [ROOT.capital.GetName] s minimálními ztrátami své armády. Jeho zkušenosti s velením a výcvikem nacionalistických jednotek před jeho přestupem k Rudé armádě budou neocenitelné — stejně jako jeho jednotky."

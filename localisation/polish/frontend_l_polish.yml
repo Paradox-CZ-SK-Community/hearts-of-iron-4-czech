@@ -216,7 +216,7 @@
  CHAT_ERROR_UNMUTE_MISSINGARGS: "Neplatná syntaxe, použijte: /unmute <uživatelské_jméno>"
  CHAT_ERROR_MUTEUNMUTE_SELF: "Nemůžete ztlumit nebo odtlumit sami sebe!"
  CHAT_ERROR_CHAT_TIMEOUT_MESSAGE_SINGULAR: "Píšete příliš často. Před odesláním další zprávy počkejte §Y1§! sekundu."
- CHAT_ERROR_CHAT_TIMEOUT_MESSAGE_PLURAL: "Píšete příliš často. Před odesláním další zprávy počkejte §Y$TIME§! sekund."
+ CHAT_ERROR_CHAT_TIMEOUT_MESSAGE_PLURAL: "Píšete příliš často. Před odesláním další zprávy počkejte $TIME|Y$ sekund."
  MODS_ALLOW_ACHIEVEMENTS: "Nejméně 1 mod má úspěchy"
  FE_RANDOMIZE_COUNTRY: "Vybrat náhodnou zemi"
  PICK_RANDOM_COUNTRY_TITLE: "Vybrat náhodnou zemi"
