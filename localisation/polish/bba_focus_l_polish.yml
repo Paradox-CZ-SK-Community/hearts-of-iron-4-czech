@@ -408,7 +408,7 @@
  ETH_counter_the_armored_threat: "Čelit obrněné hrozbě"
  ETH_counter_the_armored_threat_desc: "Obrněná technika zjevně nahrazují roli jízdy na bojišti. Bohužel nemáme, jak adekvátně čelit [ITA.GetAdjective] obrněné technice, a náš průmysl ještě není schopen jej vyrábět. Možná by [SOV.GetName] byli ochotni se vzdát některých svých starších kusů?"
  ETH_counter_the_armored_threat_LaR_tt: "\nPokud [SOV.GetFlag]§Y[SOV.GetName]§! souhlasí, [ETH.GetFlag]§Y[ETH.GetName]§! obdrží technologii §Y$armored_car1$§! a §G480§! [SOV.GetAdjective] obrněných automobilů."
- ETH_counter_the_armored_threat_NoLaR_tt: "\nPokud [SOV.GetFlag]§Y[SOV.GetName]§! souhlasí, [ETH.GetFlag]§Y[ETH.GetName]§! obdrží technologii §Y$$gw_tank_equipment$§! a §G200§! [SOV.GetAdjective] tanků."
+ ETH_counter_the_armored_threat_NoLaR_tt: "\nPokud [SOV.GetFlag]§Y[SOV.GetName]§! souhlasí, [ETH.GetFlag]§Y[ETH.GetName]§! obdrží technologii §Y$gw_tank_equipment$§! a §G200§! [SOV.GetAdjective] tanků."
  ETH_counter_the_armored_threat_NoNSB_tt: "\nPokud [SOV.GetFlag]§Y[SOV.GetName]§! souhlasí, [ETH.GetFlag]§Y[ETH.GetName]§! obdrží technologii §Y$gw_tank_equipment$§! a §G200§! [SOV.GetAdjective] tanků."
  ETH_peace_negotiations: "Mírová jednání"
  ETH_peace_negotiations_desc: "Náš lid mnoho obětoval, aby zastavil [ITA.GetAdjective] invazi. Nyní, když jsme Italům ukázali, že se před nimi nesesypeme, máme příležitost uzavřít mír - nebo přinejmenším příměří."

@@ -140,7 +140,7 @@
  tfv_canada.30.c: "Přenechat vládu nacionalistům."
  tfv_canada.40.t: "Plán na dominanci"
  tfv_canada.40.d: "Ačkoli je síla nedávno reformovaného [Root.GetAdjective] státu nepopiratelná, stejně tak i realita regionální politiky. Náš starý nepřítel, [USA.GetNameDef], dominuje kontinentu a ukázal, že se nedokáže držet stranou záležitostí za svými hranicemi.\nO to cennější je nabídka spolupráce, kterou nabídlo [From.GetNameDef]. Jedna z našich zemí nemusí mít dost síly, aby zabránila [USA.GetAdjective] intervenci sama o sobě, ale proti severu i jihu bude muset [USA.GetLeader] dvakrát přemýšlet, než podnikne jakékoliv kroky.\n\nA třeba budou vstřícnější k návratu právoplatných [Root.GetAdjective] území..."
- tfv_canada.40.a: "Vymačkáme z našeho našeho zkaženého souseda i to poslední!"
+ tfv_canada.40.a: "Vymačkáme z našeho zkaženého souseda i to poslední!"
  tfv_canada.40.b: "Nemůžeme riskovat, že budeme považováni za agresory."
  tfv_canada.41.t: "Mexiko souhlasí"
  tfv_canada.41.d: "[MEX.GetAdjectiveCap] vláda je plně zajedno ohledně hrozby, kterou pro naše země představuje agresivní politika našich jižních sousedů. Jediným způsobem, jak můžeme přežít, je prolomit jejich nadvládu nad kontinentem. Musíme zaútočit brzy, než dokončí zbrojení. Samozřejmě budeme muset našim novým přátelům poskytnout určité územní ústupky, ale společně ukončíme americkou hegemonii!"

@@ -303,7 +303,7 @@
  NORDIC_send_volunteers_desc: "TODO_NORDIC"
  NORDIC_expand_volunteer_program: "Podpořit dobrovolnictví na [FROM.GetAdjective] frontě"
  NORDIC_expand_volunteer_program_desc: " TODO_NORDIC "
- NORDIC_defend_nordic_country: "Vstoupit do války na obranu - [FROM.GetName]"
+ NORDIC_defend_nordic_country: "Vstoupit do války a bránit [FROM.GetName]"
  NORDIC_defend_nordic_country_desc: "TODO_NORDIC"
  NORDIC_decision_no_war_participation: "$NORDIC_no_war_participation$"
  NORDIC_decision_no_war_participation_desc: " TODO_NORDIC"

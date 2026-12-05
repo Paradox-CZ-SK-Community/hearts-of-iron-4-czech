@@ -275,7 +275,7 @@
  COMBAT_LOG_EMPTY_COMBATS: "Žádné boje za $TIME$."
  COMBAT_LOG_EMPTY_EQ: "Za $TIME$ nebylo ztraceno žádné vybavení"
  COMBAT_LOG_EMPTY_ENEMY_EQ: "Za $TIME$ nebylo ztraceno žádné nepřátelské vybavení."
- COMBAT_LOG_EMPTY_TEMPLATES: "Za $TIME$ nebyla žádna divize zapojena do boje."
+ COMBAT_LOG_EMPTY_TEMPLATES: "Za $TIME$ nebyla žádná divize zapojena do boje."
  COMBAT_LOG_LAST_MONTH: "poslední měsíc"
  COMBAT_LOG_LAST_MONTHS: "posledních $NUM|H$ měsíců"
  COMBAT_LOG_PERIOD_DESC: "Data za $TIME$"

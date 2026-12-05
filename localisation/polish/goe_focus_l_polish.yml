@@ -1368,7 +1368,7 @@
  AFG_communist_industrialization: "Komunistická industrializace"
  AFG_communist_industrialization_desc: "Po demontáži starých vládních mechanismů imperialistického režimu můžeme zahájit proces rychlé kolektivizace a industrializace, který přivede naši ekonomiku do 20. století."
  AFG_support_soviets_in_asia: "Podpořit Sověty v Asii"
- AFG_support_soviets_in_asia_desc: "Pro [SOU.GetAdjective] středoasijské republiky platí, že [SOU.Capital.GetCaptialVictoryPointName] je daleko, a proto se staly ohniskem kontrarevolučních aktivit. Abychom zabránili pronikání reakcionářů do naší země, měli bychom podpořit [SOU.GetNameDef] při udržování pořádku v regionu."
+ AFG_support_soviets_in_asia_desc: "Pro [SOU.GetAdjective] středoasijské republiky platí, že [SOU.Capital.GetCapitalVictoryPointName] je daleko, a proto se staly ohniskem kontrarevolučních aktivit. Abychom zabránili pronikání reakcionářů do naší země, měli bychom podpořit [SOU.GetNameDef] při udržování pořádku v regionu."
  AFG_integrate_tajik_and_uzbek_republics: "Obránce Střední Asie"
  AFG_integrate_tajik_and_uzbek_republics_desc: "Prokázali jsme, že jsme pro [SOU.GetNameDef] neocenitelným přínosem. Je tedy spravedlivé požadovat za naše úsilí územní ústupky. To by zároveň pomohlo uklidnit nepaštunské menšiny na severu."
  AFG_ally_basmachi_remnants: "Spojit se se zbytky basmačů"

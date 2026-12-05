@@ -1805,7 +1805,7 @@
  BBA_switzerland.7.desc: "Úřady v Graubündenu hlásí, že David Frankfurter, který byl ve vazbě po přiznání k vraždě zástupce nacistické strany Wilhelma Gustloffa, byl dnes ráno nalezen mrtvý ve své cele. Zda šlo o sebevraždu, nebo čin rozzuřeného nacistického sympatizanta ve věznici, zatím není známo, ale federální policie slibuje vyšetření.\n\nNemáme žádné důkazy o pochybení, okolnosti jsou však velmi záhadné a někteří jsou podezřívaví vůči [SWI.GetAdjective] vládě za to, že nedovolila [?SWI.SWI_fascist_germany.GetAdjective] zástupcům prohlédnout tělo ani místo činu."
  BBA_switzerland.7.a: "Nu dobrá"
  BBA_switzerland.8.t: "Proces s Davidem Frankfurterem"
- BBA_switzerland.8.desc: "Celé [SWI.GetName] i jeho sousedé upírají zrak na proces s Davidem Frankfurterem. Výsledek neodhalí jen osud přiznaného pachatele, ale i povahu samotné země a to, kam až je ochotna zajít v kompromitaci svých institucí a tradic.\n\nVše nasvědčuje spravedlivému trestu odnětí svobody, avšak vliv rady by mohl výsledek změnit, spoločne se samotnou podstatou země."
+ BBA_switzerland.8.desc: "Celé [SWI.GetName] i jeho sousedé upírají zrak na proces s Davidem Frankfurterem. Výsledek neodhalí jen osud přiznaného pachatele, ale i povahu samotné země a to, kam až je ochotna zajít v kompromitaci svých institucí a tradic.\n\nVše nasvědčuje spravedlivému trestu odnětí svobody, avšak vliv rady by mohl výsledek změnit, společně se samotnou podstatou země."
  BBA_switzerland.8.a: "Ať rozhodnou soudy"
  BBA_switzerland.8.b: "Prokázal službu demokracii. Měl by být omilostněn!"
  BBA_switzerland.8.c: "Nemůžeme si dovolit odcizit [?SWI.SWI_fascist_germany.GetNameDef]. Dostane maximální trest"
