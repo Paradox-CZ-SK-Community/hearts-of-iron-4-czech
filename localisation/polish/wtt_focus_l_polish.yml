@@ -740,6 +740,7 @@
  MAN_move_capitals_desc: "Starobylým hlavním městem celé Číny byl vždy Bejing. Nyní, když byl znovu dobyt, se může císař triumfálně vrátit do svého starého domova."
  MAN_claim_the_mandate_of_heaven: "Obnovit Mandát nebes"
  MAN_claim_the_mandate_of_heaven_desc: "Naše vítězství ve válce jasně ukázala, že samo Nebe uznalo císaře za spravedlivého a hodného Nebeského trůnu. Jakékoli pochybnosti o tom, že není legitimním vládcem celé Číny, musí tváří v tvář těmto přesvědčivým důkazům zmizet."
+ MAN_claim_the_mandate_of_heaven_available_tt: "Ovládá všechny státy v Číně s výjimkou následujících: §YMacao§!, §YHongkong§!, §YKuang-čou-wan§! a §YTchaj-wan§!"
  MAN_reclaim_the_empire: "Znovuzískání Říše"
  MAN_reclaim_the_empire_desc: "Nyní, když jsme získali svobodu, je čas pokračovat ve válce proti zrádcům a rebelům ve zbytku Číny. Buď budeme vládnout této zemi, nebo při pokusu o to zahyneme."
  MAN_assert_our_authority: "Prosadit naši autoritu"
